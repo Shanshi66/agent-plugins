@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码审查"
+  short_description: "审查代码改动，识别功能缺陷、安全隐患和回归风险，按严重程度给出修复建议"
+  default_prompt: "使用 $code-review 审查当前工作区的改动，按严重程度列出已核实的问题，并说明代码位置、影响和修复建议。"

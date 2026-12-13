@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git 提交"
+  short_description: "分析工作区改动，按语义拆分提交，并生成符合仓库规范的中文提交信息"
+  default_prompt: "使用 $git-commit 分析当前改动，按需拆分提交，并编写符合仓库规范的中文提交信息。"

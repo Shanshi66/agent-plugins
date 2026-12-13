@@ -5,6 +5,11 @@
       "name": "fullstack-code-review",
       "source": "./plugins/fullstack-code-review",
       "description": "Full-stack code review plugin"
+    },
+    {
+      "name": "git-commit",
+      "source": "./plugins/git-commit",
+      "description": "Create focused Git commits with Chinese messages by default"
     }
   ]
 }

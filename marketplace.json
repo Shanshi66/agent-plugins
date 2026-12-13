@@ -1,0 +1,9 @@
+{
+  "name": "agent-plugins",
+  "description": "Agent Plugins Marketplace",
+  "owner": {
+    "name": "Agent Plugins"
+  },
+  "pluginRoot": "plugins",
+  "plugins": []
+}

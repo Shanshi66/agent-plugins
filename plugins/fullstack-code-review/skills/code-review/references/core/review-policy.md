@@ -1,11 +1,16 @@
 # Review Policy
 
+## Rule precedence
+
+When applicable rules conflict, follow `project > local > external`.
+Treat explicit project requirements and architectural decisions as
+project rules. Keep all non-conflicting rules in effect.
+
 ## What to report
 
 Prioritize security, data integrity, and correctness. Trace affected
 callers and data flows across layers, including concurrent operations,
-retries, and partial failures. Use explicit project requirements and
-architectural decisions to resolve conflicts with generic advice.
+retries, and partial failures.
 
 Report a finding only when all of the following hold.
 
@@ -35,8 +40,8 @@ determine severity.
 
 ## Evidence and checks
 
-Use external skills for domain guidance only. Apply relevant local
-exceptions and retain this skill's scope, severity, and reporting rules.
+Use external skills for domain guidance only. Retain this skill's
+scope, severity, and reporting rules.
 When a reference or skill is unavailable, continue with available
 evidence and disclose the affected coverage.
 

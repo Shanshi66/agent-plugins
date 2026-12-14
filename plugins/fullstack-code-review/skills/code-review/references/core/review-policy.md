@@ -2,7 +2,7 @@
 
 ## Rule precedence
 
-When applicable rules conflict, follow `project > local > external`.
+When applicable rules conflict, follow `project > builtin > external`.
 Treat explicit project requirements and architectural decisions as
 project rules. Keep all non-conflicting rules in effect.
 

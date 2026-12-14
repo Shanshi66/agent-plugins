@@ -12,16 +12,16 @@ Resolve rule files relative to the provider's directory.
 
 Preserve upstream IDs, e.g. `external/vercel-react-best-practices/async-parallel`.
 
-## Local Rules
+## Built-in Rules
 
-### `local/react/state-identity`
+### `builtin/react/state-identity`
 
 Switch records, reorder a list, or reopen a form. Follow keys and
 component positions to determine which state is reused or discarded.
 Show the draft, selection, or submitted value that belongs to the
 wrong record.
 
-### `local/react/effect-lifetime`
+### `builtin/react/effect-lifetime`
 
 Trace values captured by an effect or callback across a render,
 dependency change, and cleanup. Check whether an old subscription or

@@ -1,6 +1,9 @@
 {
   "name": "agent-plugins",
   "private": true,
+  "pi": {
+    "skills": ["./plugins/*/skills/*/SKILL.md"]
+  },
   "scripts": {
     "prepare": "husky",
     "commitlint": "commitlint",

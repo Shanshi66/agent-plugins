@@ -19,6 +19,7 @@ Agent Plugins 是我的个人插件市场，用来集中存放日常开发中常
 | [Codex](#codex) | 单独加载 Skill | 插件市场 |
 | [ZCode](#zcode) | 插件市场 | 插件市场 |
 | [Kimi Code](#kimi-code) | 单独加载 Skill | 单独加载 Skill |
+| [Pi](#pi) | Pi 包 | Pi 包 |
 
 ## 安装与使用
 
@@ -79,4 +80,21 @@ ln -s "$PWD/plugins/fullstack-code-review/skills/code-review" "$HOME/.agents/ski
 ```text
 /skill:code-review 审查工作区改动，重点检查表单提交失败后是否保留用户输入。
 /skill:git-commit 按功能拆分并提交当前改动，用中文说明每次提交的目的。
+```
+
+### Pi
+
+将本仓库作为一个 [Pi 包](https://docs.pi.dev/latest/packages) 安装，即可加载两个技能。Pi 直接读取本地目录，请保留仓库。
+
+```sh
+pi install "$PWD"
+```
+
+如果只需要一个技能，改为执行 `pi install "$PWD/plugins/fullstack-code-review"` 或 `pi install "$PWD/plugins/git-commit"`。
+
+在会话中使用 [`/skill:技能名`](https://docs.pi.dev/latest/skills) 调用。
+
+```text
+/skill:code-review 审查当前分支相对 main 的改动。
+/skill:git-commit 分析当前改动，列出建议的提交分组，暂不提交。
 ```

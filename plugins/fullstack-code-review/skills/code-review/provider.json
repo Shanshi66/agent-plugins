@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "id": "vercel-react-best-practices",
+      "repository": "https://github.com/vercel-labs/agent-skills",
+      "ref": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "source": "skills/react-best-practices",
+      "target": "provider/vercel-react-best-practices"
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "repository": "https://github.com/vercel-labs/agent-skills",
+      "ref": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "source": "skills/composition-patterns",
+      "target": "provider/vercel-composition-patterns"
+    }
+  ]
+}

@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "prepare": "husky",
-    "commitlint": "commitlint"
+    "commitlint": "commitlint",
+    "sync:providers": "node plugins/fullstack-code-review/scripts/sync-providers.mjs"
   },
   "commitlint": {
     "extends": [

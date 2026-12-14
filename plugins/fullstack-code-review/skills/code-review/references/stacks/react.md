@@ -1,6 +1,6 @@
 # React
 
-## External skills
+## External Rules
 
 Load the relevant `SKILL.md` and read only the rules that apply to the change.
 Resolve rule files relative to the provider's directory.
@@ -12,14 +12,16 @@ Resolve rule files relative to the provider's directory.
 
 Preserve upstream IDs, e.g. `external/vercel-react-best-practices/async-parallel`.
 
-## `local/react/state-identity`
+## Local Rules
+
+### `local/react/state-identity`
 
 Switch records, reorder a list, or reopen a form. Follow keys and
 component positions to determine which state is reused or discarded.
 Show the draft, selection, or submitted value that belongs to the
 wrong record.
 
-## `local/react/effect-lifetime`
+### `local/react/effect-lifetime`
 
 Trace values captured by an effect or callback across a render,
 dependency change, and cleanup. Check whether an old subscription or

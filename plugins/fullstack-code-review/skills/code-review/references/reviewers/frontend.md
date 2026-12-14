@@ -7,10 +7,12 @@ and API consumption.
 
 ## References
 
-Load when applicable:
+Load every reference that applies to the changed behavior.
 
-- `references/stacks/react.md`
-- `references/stacks/tanstack.md`
+| Reference | When to load |
+| --- | --- |
+| `references/stacks/react.md` | Changes to React or Next.js component composition, hooks, state, rendering, data fetching, or bundle performance. |
+| `references/stacks/tanstack.md` | Changes to TanStack Query, Router, Start, or their integration, including query keys, caching, mutations, route loaders, navigation, server functions, and SSR. |
 
 ## Focus
 

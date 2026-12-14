@@ -3,7 +3,7 @@
   "name": "git-commit",
   "displayName": "Git Commit",
   "description": "Group changes into focused Git commits, check repository conventions, and write commit messages in Chinese by default.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Agent Plugins"
   }

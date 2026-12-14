@@ -13,6 +13,34 @@
       "ref": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "source": "skills/composition-patterns",
       "target": "provider/vercel-composition-patterns"
+    },
+    {
+      "id": "tanstack-query-best-practices",
+      "repository": "https://github.com/DeckardGer/tanstack-agent-skills",
+      "ref": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "source": "skills/tanstack-query",
+      "target": "provider/tanstack-query-best-practices"
+    },
+    {
+      "id": "tanstack-router-best-practices",
+      "repository": "https://github.com/DeckardGer/tanstack-agent-skills",
+      "ref": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "source": "skills/tanstack-router",
+      "target": "provider/tanstack-router-best-practices"
+    },
+    {
+      "id": "tanstack-start-best-practices",
+      "repository": "https://github.com/DeckardGer/tanstack-agent-skills",
+      "ref": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "source": "skills/tanstack-start",
+      "target": "provider/tanstack-start-best-practices"
+    },
+    {
+      "id": "tanstack-integration-best-practices",
+      "repository": "https://github.com/DeckardGer/tanstack-agent-skills",
+      "ref": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "source": "skills/tanstack-integration",
+      "target": "provider/tanstack-integration-best-practices"
     }
   ]
 }

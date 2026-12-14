@@ -10,6 +10,7 @@ and API consumption.
 Load when applicable:
 
 - `references/stacks/react.md`
+- `references/stacks/tanstack.md`
 
 ## Focus
 

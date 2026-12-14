@@ -18,7 +18,7 @@ Agent Plugins 提供代码审查和 Git 提交两个插件，可在不同的编�
 | [Claude Code](#claude-code) | 插件市场 | 插件市场 |
 | [Codex](#codex) | 单独加载 Skill | 插件市场 |
 | [ZCode](#zcode) | 插件市场 | 插件市场 |
-| [Kimi Code](#kimi-code) | 单独加载 Skill | 单独加载 Skill |
+| [Kimi Code](#kimi-code) | 插件市场 | 插件市场 |
 | [Pi](#pi) | Pi 包 | Pi 包 |
 | [Antigravity](#antigravity) | 本地插件 | 本地插件 |
 
@@ -76,18 +76,19 @@ codex plugin add git-commit@agent-plugins
 
 ### Kimi Code
 
-建议直接使用 [Agent Skills](https://www.kimi.com/code/docs/kimi-code-cli/customization/skills.html) 安装。[marketplace.kimi.json](marketplace.kimi.json) 使用 `name` 标识插件，与 [Kimi 自定义市场](https://www.kimi.com/code/docs/kimi-code-cli/customization/plugins.html) 要求的 `id` 不一致。
-
-将需要的技能目录完整复制到目标项目的 `.kimi-code/skills/` 下。要在所有项目中使用，复制到用户级技能目录（默认为 `~/.kimi-code/skills/`）。
-
-- [plugins/fullstack-code-review/skills/code-review/](plugins/fullstack-code-review/skills/code-review/)
-- [plugins/git-commit/skills/git-commit/](plugins/git-commit/skills/git-commit/)
-
-在会话中输入 `/skill:` 选择技能。
+在 Kimi Code CLI 或 Desktop 的会话中加载 [Kimi 自定义市场](marketplace.kimi.json)：
 
 ```text
-/skill:code-review 审查工作区改动，重点检查表单提交失败后是否保留用户输入。
-/skill:git-commit 按功能拆分并提交当前改动，用中文说明每次提交的目的。
+/plugins marketplace https://raw.githubusercontent.com/Shanshi66/agent-plugins/main/marketplace.kimi.json
+```
+
+选择需要的插件并按 `Enter` 安装。安装完成后执行 `/reload`，或使用 `/new` 开启新会话。
+
+在会话中使用 `/skill:插件名:技能名` 调用：
+
+```text
+/skill:fullstack-code-review:code-review 审查工作区改动，重点检查表单提交失败后是否保留用户输入。
+/skill:git-commit:git-commit 按功能拆分并提交当前改动，用中文说明每次提交的目的。
 ```
 
 ### Pi

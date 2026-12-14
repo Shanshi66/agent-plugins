@@ -1,0 +1,9 @@
+{
+  "name": "fullstack-code-review",
+  "description": "Full-stack code review plugin",
+  "version": "1.0.2",
+  "author": {
+    "name": "Agent Plugins"
+  },
+  "skills": "./skills/"
+}

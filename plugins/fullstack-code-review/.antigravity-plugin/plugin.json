@@ -3,7 +3,7 @@
   "name": "fullstack-code-review",
   "displayName": "Fullstack Code Review",
   "description": "Review code changes, commits, branches, or pull requests and report actionable findings with severity, impact, and suggested fixes.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "Agent Plugins"
   }

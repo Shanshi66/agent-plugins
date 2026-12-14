@@ -16,7 +16,7 @@ Agent Plugins 提供代码审查和 Git 提交两个插件，可在不同的编�
 | Agent | `fullstack-code-review` | `git-commit` |
 | --- | --- | --- |
 | [Claude Code](#claude-code) | 插件市场 | 插件市场 |
-| [Codex](#codex) | 单独加载 Skill | 插件市场 |
+| [Codex](#codex) | 插件市场 | 插件市场 |
 | [ZCode](#zcode) | 插件市场 | 插件市场 |
 | [Kimi Code](#kimi-code) | 插件市场 | 插件市场 |
 | [Pi](#pi) | Pi 包 | Pi 包 |
@@ -54,17 +54,15 @@ claude plugin install git-commit@agent-plugins
 
 ### Codex
 
-[Codex 插件市场](.agents/plugins/marketplace.json) 目前只收录了 `git-commit`。在终端执行以下命令安装。
+在终端添加 [Codex 插件市场](.agents/plugins/marketplace.json)，然后按需执行对应的安装命令。
 
 ```sh
 codex plugin marketplace add https://github.com/Shanshi66/agent-plugins.git
+codex plugin add fullstack-code-review@agent-plugins
 codex plugin add git-commit@agent-plugins
 ```
 
-如需代码审查，将 [code-review](plugins/fullstack-code-review/skills/code-review/) 整个目录复制到以下任一 [Codex 技能目录](https://developers.openai.com/codex/skills/) 下。
-
-- 仅当前项目使用，复制到目标项目的 `.agents/skills/` 下。
-- 所有项目共用，复制到 `~/.agents/skills/` 下。
+已添加市场的用户可运行 `codex plugin marketplace upgrade agent-plugins` 刷新目录，然后安装需要的插件。
 
 在会话中输入 `$`，选择 `code-review`（代码审查）或 `git-commit`（Git 提交），再描述任务。例如，选择 `git-commit` 后输入「分析当前改动，列出建议的提交分组，暂不提交」。
 

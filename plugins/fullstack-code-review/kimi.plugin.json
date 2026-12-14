@@ -1,6 +1,6 @@
 {
   "name": "fullstack-code-review",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Full-stack code review plugin",
   "skills": "./skills/"
 }

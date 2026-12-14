@@ -20,6 +20,7 @@ Agent Plugins 是我的个人插件市场，用来集中存放日常开发中常
 | [ZCode](#zcode) | 插件市场 | 插件市场 |
 | [Kimi Code](#kimi-code) | 单独加载 Skill | 单独加载 Skill |
 | [Pi](#pi) | Pi 包 | Pi 包 |
+| [Antigravity](#antigravity) | 本地插件 | 本地插件 |
 
 ## 安装与使用
 
@@ -97,4 +98,22 @@ pi install "$PWD"
 ```text
 /skill:code-review 审查当前分支相对 main 的改动。
 /skill:git-commit 分析当前改动，列出建议的提交分组，暂不提交。
+```
+
+### Antigravity
+
+使用 [Antigravity CLI](https://antigravity.google/docs/plugins/) 按需安装本地插件。
+
+```sh
+agy plugin install ./plugins/fullstack-code-review
+agy plugin install ./plugins/git-commit
+```
+
+使用 Antigravity App 或 IDE 时，也可以将 `plugins/fullstack-code-review/` 或 `plugins/git-commit/` 整个目录复制到目标项目的 `.agents/plugins/` 下。要在所有项目中使用，复制到 `~/.gemini/config/plugins/` 下。请保留隐藏目录 `.antigravity-plugin/`。
+
+在会话中直接输入 `/技能名` 调用。
+
+```text
+/code-review 审查工作区改动，重点检查错误处理。
+/git-commit 只提交本次错误处理的改动，使用中文提交信息。
 ```

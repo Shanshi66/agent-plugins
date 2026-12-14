@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "git-commit",
+  "displayName": "Git Commit",
+  "description": "Group changes into focused Git commits, check repository conventions, and write commit messages in Chinese by default.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Agent Plugins"
+  }
+}

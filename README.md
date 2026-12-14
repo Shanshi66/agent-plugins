@@ -84,6 +84,8 @@ codex plugin add git-commit@agent-plugins
 
 选择需要的插件并按 `Enter` 安装。安装完成后执行 `/reload`，或使用 `/new` 开启新会话。
 
+推送到 `main` 分支后，GitHub Actions 会自动将每个插件打包为 ZIP，并更新 [`plugins-latest` Release](https://github.com/Shanshi66/agent-plugins/releases/tag/plugins-latest)。这些 ZIP 可用于 Kimi Code 或其他需要插件压缩包的场景，市场清单使用固定的附件地址，无需在每次发布后修改。
+
 在会话中使用 `/skill:插件名:技能名` 调用：
 
 ```text

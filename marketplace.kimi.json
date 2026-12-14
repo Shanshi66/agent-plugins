@@ -3,12 +3,12 @@
   "plugins": [
     {
       "id": "fullstack-code-review",
-      "source": "./plugins/fullstack-code-review",
+      "source": "https://github.com/Shanshi66/agent-plugins/releases/download/plugins-latest/fullstack-code-review.zip",
       "description": "Full-stack code review plugin"
     },
     {
       "id": "git-commit",
-      "source": "./plugins/git-commit",
+      "source": "https://github.com/Shanshi66/agent-plugins/releases/download/plugins-latest/git-commit.zip",
       "description": "Create focused Git commits with Chinese messages by default"
     }
   ]
